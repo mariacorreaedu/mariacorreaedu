@@ -1,7 +1,7 @@
 ## Olá, Bem vindo! 👋
 
 Eu sou a **Maria Eduarda** (pode me chamar de Maria), profissional júnior de tecnologia com foco em **automação de processos, dados e desenvolvimento com IA**. No dia a dia, mapeio processos em **BPMN**, desenho fluxos de trabalho e transformo tarefas repetitivas em automações, principalmente com **n8n**, **Claude** e **GPT**.
-Antes de construir qualquer coisa, gosto de entender como ela funciona por baixo, e é isso que me move na tecnologia: pegar um processo confuso, entender o mecanismo e deixar ele simples e automático.
+Antes de construir qualquer coisa, gosto de entender como ela funciona por baixo, e é isso que me move na tecnologia: pegar um processo confuso, entender o mecanismo e deixar ele simples e padronizado, para facilitar a rotina de quem trabalha com ele. Quero trabalhar em algo que realmente faça diferença: ajudar as pessoas a render mais, atender melhor e servir ao próximo, com menos estresse.
 
 <p>
   <a href="https://www.linkedin.com/in/maria-eduarda-corr%C3%AAa-544725279" target="_blank">
@@ -55,7 +55,10 @@ Antes de construir qualquer coisa, gosto de entender como ela funciona por baixo
 ## 🐍 Meus commits
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mariacorreaedu/mariacorreaedu/output/snake.svg" alt="Gráfico de contribuições animado" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariacorreaedu/mariacorreaedu/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/mariacorreaedu/mariacorreaedu/output/snake.svg" alt="Gráfico de contribuições animado" />
+  </picture>
 </p>
 
 
