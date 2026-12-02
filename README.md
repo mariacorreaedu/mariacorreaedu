@@ -7,11 +7,8 @@ Antes de construir qualquer coisa, gosto de entender como ela funciona por baixo
   <a href="https://www.linkedin.com/in/maria-eduarda-corr%C3%AAa-544725279" target="_blank">
     <img height="24" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:correamariaeduarda435@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=correamariaeduarda435@gmail.com" target="_blank">
     <img height="24" alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/SEU_INSTAGRAM" target="_blank">
-    <img height="24" alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   
 </p>
